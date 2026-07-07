@@ -1,0 +1,67 @@
+{
+  "name": "luminadash",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Vue 3 + TypeScript + ECharts 流光数据大屏",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "lint": "eslint . --ext .vue,.ts --max-warnings 0 && stylelint \"src/**/*.{css,vue}\"",
+    "format": "prettier --write .",
+    "test": "vitest run --coverage",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test",
+    "typecheck": "vue-tsc --noEmit",
+    "prepare": "husky"
+  },
+  "dependencies": {
+    "@vueuse/core": "latest",
+    "autofit.js": "latest",
+    "echarts": "^5.5.1",
+    "pinia": "^2.3.1",
+    "vue": "^3.5.13",
+    "vue-echarts": "^6.7.3"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "latest",
+    "@commitlint/config-conventional": "latest",
+    "@playwright/test": "latest",
+    "@testing-library/vue": "latest",
+    "@types/node": "latest",
+    "@vitejs/plugin-vue": "^5.2.1",
+    "@vitest/coverage-v8": "latest",
+    "@vue/eslint-config-prettier": "latest",
+    "@vue/eslint-config-typescript": "latest",
+    "@vue/test-utils": "latest",
+    "eslint": "^8.57.1",
+    "eslint-plugin-vue": "latest",
+    "husky": "latest",
+    "jsdom": "latest",
+    "lint-staged": "latest",
+    "playwright": "latest",
+    "postcss-html": "latest",
+    "prettier": "latest",
+    "stylelint": "latest",
+    "stylelint-config-recommended-vue": "latest",
+    "stylelint-config-standard": "latest",
+    "typescript": "^5.7.3",
+    "vite": "^5.4.14",
+    "vitest": "latest",
+    "vue-tsc": "latest"
+  },
+  "lint-staged": {
+    "*.{ts,vue}": [
+      "eslint --fix",
+      "prettier --write"
+    ],
+    "*.{css,vue}": [
+      "stylelint --fix",
+      "prettier --write"
+    ],
+    "*.{json,md,html,cjs}": [
+      "prettier --write"
+    ]
+  }
+}

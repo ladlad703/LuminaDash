@@ -1,0 +1,65 @@
+:root {
+  color-scheme: dark;
+  --color-bg: #06101f;
+  --color-panel: #0c1a35;
+  --color-text: #e8f7ff;
+  --color-text-muted: #8ea7ce;
+  --color-primary: #00e5ff;
+  --color-secondary: #8b5cf6;
+  --color-success: #36f6a6;
+  --color-danger: #ff6b8a;
+  --shadow-panel: 0 22px 60px rgb(0 0 0 / 28%), inset 0 0 30px rgb(0 229 255 / 6%);
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 0.55;
+    transform: scale(0.9);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.2);
+  }
+}
+
+@keyframes borderFlow {
+  0% {
+    opacity: 0.36;
+    filter: hue-rotate(0deg);
+  }
+
+  50% {
+    opacity: 0.8;
+    filter: hue-rotate(80deg);
+  }
+
+  100% {
+    opacity: 0.36;
+    filter: hue-rotate(0deg);
+  }
+}
+
+@keyframes breathing {
+  0%,
+  100% {
+    opacity: 0.35;
+    transform: scale(0.92);
+  }
+
+  50% {
+    opacity: 0.75;
+    transform: scale(1.04);
+  }
+}
+
+@keyframes drift {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+
+  to {
+    transform: translate3d(-72px, -72px, 0);
+  }
+}
